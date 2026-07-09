@@ -82,10 +82,10 @@
   "devDependencies": {
     "@protobuf-ts/plugin": "^2.11.1",
     "@protobuf-ts/protoc": "^2.11.1",
-    "@types/node": "^25.8.0",
+    "@types/node": "^26.1.1",
     "@types/ws": "^8.5.13",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "viem": "^2.49.0",
-    "vitest": "^4.1.6"
+    "vitest": "^4.1.10"
   }
 }
